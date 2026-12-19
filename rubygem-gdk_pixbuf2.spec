@@ -2,7 +2,7 @@
 Summary:	Ruby binding of GdkPixbuf-2.x
 Name:		rubygem-gdk_pixbuf2
 Version:	3.4.9
-Release:	1
+Release:	2
 Group:		Development/Ruby
 License:	GPLv2+ or Ruby
 URL:		https://ruby-gnome2.sourceforge.jp/
